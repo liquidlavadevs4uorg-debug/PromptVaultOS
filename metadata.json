@@ -1,0 +1,6 @@
+{
+  "name": "Prompt Vault OS",
+  "description": "Tactile 3D Bi-modal Neumorphic Prompt Engineering & AI Assistant Platform by Lavaz Life Designs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
